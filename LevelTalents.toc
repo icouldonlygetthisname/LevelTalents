@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Level Talents
+## Notes: Spends new talent points in a set order as you level on WoW Forever. Off until enabled per character.
+## Author: icouldonlygetthisname
+## Version: 0.4.0
+## IconTexture: Interface\Icons\Ability_Marksmanship
+## Category: Leveling
+## SavedVariablesPerCharacter: LevelTalentsCharDB
+
+Builds.lua
+Spells.lua
+Core.lua
+Window.lua
+Trainer.lua
